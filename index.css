@@ -38,8 +38,16 @@ header{
 }
 
 
+.HEAD
 
-
+.middle-left{
+    margin-right: 150px;
+}
+.middle{
+    display:flex;
+    justify-content: center;
+    margin-bottom: 240px;
+}   
 .middle-left-top-top-text{
     color: gray;
     text-align: left;
@@ -86,31 +94,73 @@ header{
     font-size: 12px;
     color: gray;
 }
-
-
-/* test position */
-
-.test{
-    height: 200px;
-    width: 200px;
-    background-color: blue;
-    position: relative;
-    right: 0;
+.bottom{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
 }
-
-.abso1{
-    height: 30px;
-    width: 30px;
-    background-color: red;
-    position: absolute;
-    bottom: 10px;
+.bottom-top-top{
+    text-align: center;
 }
-
-.abso2{
-    height: 30px;
-    width: 30px;
+.bottom-top-top-text-1{
+    font-size: 24px;
+    color: gray;
+    margin-bottom: 10px;
+}
+.bottom-top-bottom-text-2{
+    font-size: 48px;
+    margin-bottom: 80px;
+}
+.bottom-bottom-left{
+    width: 285px;
+    height: 370px;
+    background-color:floralwhite;
+    border-radius: 24px;
+}
+.pack-1{
+    padding-top: 40px;
+    padding-left: 40px;
+    font-size: 24px;
+    margin-bottom: 28px;
+    
+}
+.plan{
+    margin-bottom: 13px;
+    margin-left: 20px;
+    color: gray;
+}
+.plaan{
+    margin-bottom: 50px;
+    
+}
+.price-1{
+    margin-left: 130px;
+    font-size: 32px
+}
+.bottom-botto{
+    display: flex; 
+}
+.bottom-bottom-left{
+    margin-right: 20px;
+}
+.price-2{
+    margin-top: 115px;
+    font-size: 32px ;
+    margin-left: 130px ;
+}
+.bottom{
+    margin-bottom: 240px;
+}
+.yrool-center{
     background-color: black;
+    width: auto;
+    height: 393px;
+}
+.yrool-center-text{
     color: white;
+.HEAD
     position: absolute;
 }
 .middle{
