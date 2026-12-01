@@ -13,7 +13,7 @@ main{
 header{
     padding: 19px 0;
     background-color: black;
-    text-align: right;
+    text-align: center;
     margin-bottom: 120px;
 }
 .top-text-1{
@@ -36,10 +36,6 @@ header{
     justify-content: space-around;
     margin-bottom: 240px;
 }
-
-
-.HEAD
-
 .middle-left{
     margin-right: 150px;
 }
@@ -99,7 +95,6 @@ header{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    
 }
 .bottom-top-top{
     text-align: center;
@@ -116,13 +111,13 @@ header{
 .bottom-bottom-left{
     width: 285px;
     height: 370px;
-    background-color:floralwhite;
+    background-color:#F4F4F4;
     border-radius: 24px;
 }
 .pack-1{
     padding-top: 40px;
     padding-left: 40px;
-    font-size: 24px;
+    font-size: 24px; 
     margin-bottom: 28px;
     
 }
@@ -137,7 +132,37 @@ header{
 }
 .price-1{
     margin-left: 130px;
-    font-size: 32px
+    font-size: 32px;
+    margin-top: 22px;
+    margin-bottom: 40px;
+}
+.bottom-bottom-right{
+    width: 285px;
+    height: 370px;
+    background-color:#F4F4F4;
+    border-radius: 24px;
+}
+.pack-2{
+    padding-top: 40px;
+    padding-left: 40px;
+    font-size: 24px; 
+    margin-bottom: 28px;
+    
+}
+.plan{
+    margin-bottom: 13px;
+    margin-left: 20px;
+    color: gray;
+}
+.plaan{
+    margin-bottom: 50px;
+    
+}
+.price-2{
+    margin-left: 130px;
+    font-size: 32px;
+    margin-top: 22px;
+    margin-bottom: 40px;
 }
 .bottom-botto{
     display: flex; 
@@ -145,37 +170,52 @@ header{
 .bottom-bottom-left{
     margin-right: 20px;
 }
-.price-2{
-    margin-top: 115px;
-    font-size: 32px ;
-    margin-left: 130px ;
-}
 .bottom{
     margin-bottom: 240px;
 }
-.yrool-center{
-    background-color: black;
-    width: auto;
+
+.yrool{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #171717;
     height: 393px;
+    padding-top: 150px;
+    margin-bottom: 1px;
 }
 .yrool-center-text{
     color: white;
-.HEAD
-    position: absolute;
-}
-.middle{
-    display:flex;
-    justify-content: space-between;
-    margin-bottom: 240px;
-}
-.dund-dood-deed{
-    color: grey;
     text-align: center;
-    font-size: 29px;
-    margin: 10px;
+    font-size: 32px;
+    margin-bottom: 10px;
 }
-.dund-dood-dood{
+.button{
+    background-color: #18BA51;
+    width: 130px;
+    height: 44px;
+    color: white;
+    font-size: 16px;
     text-align: center;
-    font-size: 39px;
-    margin-bottom: 80px;
+    border-radius: 4px;
+}
+.ul{
+    height: 228px;
+    background-color: #101010;
+} 
+.credits-left{
+    margin-left: 120px;
+    margin-right: 738px;
+}
+.logo{
+    padding-top: 80px;
+}
+.credits{
+    display: flex;
+}
+.credits-right{
+    background-color: white;
+    width: 381px;
+    height: 44px;
+    margin-top: 92px;
+    margin-right: 120px;
 }
